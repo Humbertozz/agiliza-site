@@ -1,0 +1,28 @@
+:root {
+  --ink: #1b3a42;
+  --ink-soft: #3d4f55;
+  --paper: #f4f1ea;
+  --paper-raised: #fbf9f5;
+  --white: #fffcf8;
+  --line: #ddd6ca;
+  --line-strong: #b7aea0;
+  --teal-800: #0f4c54;
+  --teal-700: #146570;
+  --teal-500: #1f8c96;
+  --teal-100: #e7f4f4;
+  --mist: #b7e6e8;
+  --sand: #f3e6d0;
+  --danger: #8c2f2f;
+  --radius-sm: 12px;
+  --radius: 18px;
+  --radius-lg: 28px;
+  --shadow: 0 16px 40px rgba(27, 58, 66, 0.16);
+  --shadow-sm: 0 8px 22px rgba(27, 58, 66, 0.08);
+  --header-h: 76px;
+  --measure: 66ch;
+  --font: "Sora", "Segoe UI", sans-serif;
+  color-scheme: light;
+  font-family: var(--font);
+  color: var(--ink);
+  background: var(--paper);
+}
